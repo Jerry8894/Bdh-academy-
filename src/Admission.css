@@ -1,0 +1,295 @@
+.admission-page {
+  min-height: 100vh;
+  background: #f4f6fa;
+  color: #172033;
+  font-family: Arial, sans-serif;
+}
+
+.admission-header {
+  background: #101a32;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admission-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admission-logo {
+  background: #d5ad61;
+  color: #101a32;
+  padding: 13px;
+  border-radius: 10px;
+  font-weight: 900;
+}
+
+.admission-brand strong,
+.admission-brand span {
+  display: block;
+}
+
+.admission-brand strong {
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.admission-brand span {
+  color: #aab5cb;
+  font-size: 9px;
+  margin-top: 5px;
+}
+
+.admission-header a {
+  color: #e4bd70;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.admission-hero {
+  background: linear-gradient(110deg, #172746, #263d65);
+  color: white;
+  text-align: center;
+  padding: 65px 20px 75px;
+}
+
+.admission-hero > span {
+  color: #e4bd70;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.admission-hero h1 {
+  font-size: clamp(27px, 5vw, 43px);
+  margin: 17px 0 12px;
+}
+
+.admission-hero p {
+  color: #c1ccdf;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 540px;
+  margin: auto;
+}
+
+.admission-container {
+  max-width: 1050px;
+  margin: -35px auto 50px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 22px;
+  align-items: start;
+  position: relative;
+}
+
+.payment-card,
+.admission-form-card {
+  background: white;
+  border: 1px solid #e9edf3;
+  border-radius: 15px;
+  padding: 27px;
+  box-shadow: 0 12px 35px #1720330c;
+}
+
+.admission-label {
+  color: #a77c2e;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}
+
+.payment-card h2 {
+  color: #172746;
+  font-size: 35px;
+  margin: 13px 0 8px;
+}
+
+.payment-card > p,
+.form-intro {
+  color: #788398;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.payment-details {
+  background: #f6f7fa;
+  border-radius: 10px;
+  padding: 17px;
+  margin-top: 23px;
+}
+
+.payment-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 11px 0;
+  border-bottom: 1px solid #e7eaf0;
+}
+
+.payment-details div:last-child {
+  border-bottom: 0;
+}
+
+.payment-details span {
+  color: #8791a4;
+  font-size: 10px;
+}
+
+.payment-details strong {
+  color: #172746;
+  font-size: 14px;
+}
+
+.payment-note {
+  background: #fff8e9;
+  border-left: 3px solid #d5ad61;
+  padding: 13px;
+  margin-top: 20px;
+  border-radius: 4px;
+}
+
+.admission-form-card h2 {
+  font-size: 23px;
+  margin: 10px 0 5px;
+  color: #172746;
+}
+
+.admission-form-card form {
+  display: grid;
+  gap: 16px;
+  margin-top: 23px;
+}
+
+.admission-form-card label {
+  display: grid;
+  gap: 8px;
+  color: #39445a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.admission-form-card input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  border: 1px solid #dfe4ed;
+  border-radius: 8px;
+  padding: 13px;
+  background: white;
+  color: #172033;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.admission-form-card input:focus {
+  border-color: #c99b43;
+  box-shadow: 0 0 0 3px #c99b431c;
+}
+
+.admission-form-card input[type="file"] {
+  background: #f8f9fb;
+}
+
+.selected-proof {
+  color: #397a50;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.admission-form-card button {
+  border: 0;
+  border-radius: 8px;
+  padding: 15px;
+  background: #172746;
+  color: white;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.admission-form-card button:hover {
+  background: #263d65;
+}
+
+.admission-form-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admission-message {
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.admission-message.success {
+  background: #e9f7ed;
+  color: #216b39;
+}
+
+.admission-message.error {
+  background: #fff0ee;
+  color: #a52f27;
+}
+
+.verification-note {
+  color: #8791a4;
+  font-size: 10px;
+  line-height: 1.7;
+  margin-top: 17px;
+}
+
+.admission-footer {
+  background: #101a32;
+  color: #aab5cb;
+  padding: 25px 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 25px;
+  font-size: 10px;
+}
+
+.admission-footer strong {
+  color: #e4bd70;
+}
+
+@media (max-width: 750px) {
+  .admission-container {
+    grid-template-columns: 1fr;
+    max-width: 540px;
+  }
+
+  .admission-hero {
+    padding: 50px 20px 65px;
+  }
+}
+
+@media (max-width: 450px) {
+  .admission-header {
+    padding: 15px;
+  }
+
+  .admission-brand strong {
+    font-size: 12px;
+  }
+
+  .payment-card,
+  .admission-form-card {
+    padding: 20px;
+  }
+
+  .admission-footer {
+    flex-direction: column;
+    align-items: center;
+  }
+}
