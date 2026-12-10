@@ -7,6 +7,7 @@ import Dashboard from './Dashboard'
 import AdminDashboard from './AdminDashboard'
 import Admission from './Admission'
 import Register from './Register'
+import ResetPassword from './ResetPassword'
 
 function App() {
   const path = decodeURIComponent(window.location.pathname)
@@ -15,6 +16,7 @@ function App() {
     .toLowerCase()
   if (path === '/admission') return <Admission />
   if (path === '/register') return <Register />
+  if (path === '/reset-password') return <ResetPassword />
   const [user, setUser] = useState(null)
   const [student, setStudent] = useState(null)
   const [isAdmin, setIsAdmin] = useState(false)
